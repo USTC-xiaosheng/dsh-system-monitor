@@ -52,7 +52,6 @@ window.__ModuleLoader__.load({
         gpuMemDetail: '显存 {used} / {total} MiB',
         samplingNote: '面板打开时约每秒采样一次；面板隐藏后自动停止采样',
         chipAria: '系统监控悬浮条，点击展开详情',
-        chipNote: '会话打开时约每 2 秒采样一次；超过 80% 变黄、超过 95% 变红',
         closeLabel: '关闭',
         settingsHeading: '监控设置',
         settingsNote: '以下选项同时作用于悬浮窗与「系统监控」页面：选择「显示」的项目会出现，选择「隐藏」的项目会隐藏；修改后立即保存并生效。',
@@ -83,7 +82,6 @@ window.__ModuleLoader__.load({
         gpuMemDetail: 'VRAM {used} / {total} MiB',
         samplingNote: 'Samples about once per second while the panel is open; sampling stops when it is hidden',
         chipAria: 'System monitor chip; click to expand details',
-        chipNote: 'Samples about every 2 seconds while a conversation is open; yellow above 80%, red above 95%',
         closeLabel: 'Close',
         settingsHeading: 'Monitor settings',
         settingsNote: 'These options apply to both the floating chip and the System monitor page: items set to "Show" appear, items set to "Hide" stay hidden; changes save and apply immediately.',
@@ -264,7 +262,7 @@ window.__ModuleLoader__.load({
       const W = 240;
       const H = 36;
       const values = Array.isArray(props.values) ? props.values : [];
-      const color = props.level === 'high' ? '#ef4444' : props.level === 'warn' ? '#eab308' : 'currentColor';
+      const color = props.level === 'high' ? '#ef4444' : props.level === 'warn' ? '#eab308' : '#3b82f6';
       let points = '';
       if (values.length > 0) {
         const n = values.length;
@@ -625,8 +623,7 @@ window.__ModuleLoader__.load({
                             h('div', { className: 'sysmon-row-head' },
                               h('span', { className: 'sysmon-row-label' }, translate('gpuLabel')),
                               h('span', { className: 'sysmon-row-value' }, translate('gpuUnavailable')))))
-                    : null,
-                  h('p', { className: 'sysmon-note', style: { marginTop: 8 } }, translate('chipNote')))),
+                    : null)),
           document.body) : null);
     }
 

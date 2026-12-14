@@ -1,6 +1,6 @@
 {
   "name": "@ustcxiaosheng/dsh-system-monitor",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "DSH 桌面端系统监控插件：输入框上方的悬浮条与右侧边栏面板实时显示 CPU、内存、GPU、显存占用及趋势曲线。",
   "license": "MIT",
   "author": "ustcxiaosheng",
