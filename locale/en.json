@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "System Monitor",
+    "description": "A floating chip above the composer shows live CPU and memory usage (samples about every 2 seconds while a conversation is open); click it for a detail card with GPU and mini trend curves. A full sidebar panel is also available. Yellow above 80%, red above 95%. GPU data comes from nvidia-smi. Monitor settings on the plugin detail page set the floating chip and each metric (CPU, GPU, memory, VRAM) to Show or Hide.",
+    "detail": "docs/DETAIL.md"
+  }
+}

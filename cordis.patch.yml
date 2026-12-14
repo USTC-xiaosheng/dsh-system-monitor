@@ -1,0 +1,9 @@
+- insert:
+    - id: '@ustcxiaosheng/dsh-system-monitor:system-monitor'
+      name: '@ustcxiaosheng/dsh-system-monitor'
+      config:
+        chipEnabled: true
+        showCpu: true
+        showGpu: true
+        showMem: true
+        showVram: true
